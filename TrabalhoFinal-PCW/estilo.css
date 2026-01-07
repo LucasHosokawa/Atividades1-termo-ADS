@@ -1,0 +1,112 @@
+@charset "UTF-8";
+
+* {margin: 0;
+font-family: Arial, Helvetica, sans-serif;}
+
+header {background-color: #BC1419;
+color: white;
+padding: 10px;
+display: flex;
+flex-flow: row wrap;
+justify-content: space-between;
+align-items: center;}
+
+header > h1 {text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.349);}
+
+header > nav {display: flex;
+flex-flow: row wrap;
+justify-content: flex-end;}
+
+header > nav > a {border: 2px solid white;
+color: white;
+padding: 10px;
+margin: 5px;
+border-radius: 5px;
+text-decoration: none;
+text-align: center;
+font-weight: bold;}
+
+header > nav > a:hover {background-color: white;
+color: black;
+transition: background-color .3s;}
+
+.carro {max-width: 350px;}
+
+.foto {border-radius: 50%; /* CSS da foto do portifólio*/
+padding: 10px;}
+
+.portifolio {background-color: #0B66C3;
+border-radius: 30px;}
+
+.links {font-weight: bold;
+color:black;}
+
+.links:link {color: black;
+text-decoration: none;}
+
+.links:visited {color: black;
+text-decoration: none;}
+
+.links:hover {color: black;
+text-decoration: underline;}
+
+.links:active {color: black;
+text-decoration: none;}
+
+.botao {background-color:#F5391E; /* CSS dos botões de cadastro */
+font-weight: bold;
+color: white;
+padding: 8px;
+margin: 15px;} 
+
+footer {display: flex;
+justify-content: center;}
+
+.inicio {display: flex;  /* Usado na página inicial e nas páginas dos detalhes dos anuncios */
+flex-direction: column;       
+justify-content: center;      
+align-items: center;           
+text-align: center;           
+position: relative;
+height: 83vh;
+margin: 5px;}
+
+.login {display: flex;
+justify-content: center;      
+align-items: center;
+margin: 20px;
+padding: 10px;
+font-weight: bold;}
+
+.cadastro {margin: 10px;
+font-weight: bold;}
+
+.container {display: flex; /* CSS da página de Anuncio*/
+flex-direction: row;
+flex-wrap: wrap;}
+
+section > .card {width: 47vw;
+text-align: center;}
+
+.card {background: white;
+padding: 15px;
+border-radius: 8px;}
+
+.card > h4 {margin: 10px;} /*Fim do trecho de CSS da página de anuncio*/
+
+.detalhe {border: 2px solid black; /* CSS do botão de +detalhes dos anuncios*/
+color: black;
+padding: 10px;
+margin: 5px;
+border-radius: 5px;
+text-decoration: none;
+text-align: center;
+font-weight: bold;}
+
+.detalhe:hover {background-color:#BC1419; 
+color: white;
+transition: background-color .3s;} /* CSS do botão de +detalhes dos anuncios*/
+
+.preco {font-weight: bold;}
+
+.titulo {margin: 10px;}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Veículo</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <section>
+        <header>
+            <h1>Classificados de Carros Online</h1>
+            <nav>   
+                <a href="inicio.html">Início</a>
+                <a href="anuncio.html">Anúncios</a>
+            </nav>
+        </header>
+        <section class="cadastro">
+            <form>
+                <label for="ititulo">Título do anúncio:</label>
+                <input type="text" name="ititulo" size="40"  maxlength="40"required> 
+                <br><br>
+                <label for="ipreco">Preço:</label>
+                <input type="text" name="ipreco" size="20"  maxlength="15"required> 
+                <br><br>
+                <label for="ikm">Quilometragem:</label>
+                <input type="text" name="ikm" size="20"  maxlength="15"required> 
+                <br><br>
+                <label for="idescricao">Descrição do Veículo:</label><br>
+                <textarea name="idescricao" rows="5" cols="30"></textarea>
+                <br>
+                <label for="iopc">Opcionais:</label><br>
+                <input type="checkbox" name="iopc" value="1">Direção Hidraulica<br>
+                <input type="checkbox" name="iopc1" value="2">Ar-Condicionado<br>
+                <input type="checkbox" name="iopc2" value="3">Vidros Elétricos<br>
+                <input type="checkbox" name="iopc3" value="4">Travas Elétricas<br>
+                <input type="checkbox" name="iopc4" value="5">Alarme<br>
+                <input type="checkbox" name="iopc5" value="6">Som Bluetooth<br>
+                <br>
+                <label for="icomb">Combustível:</label>
+                <select name="icomb" required>
+                    <option value="1">Flex</option>
+                    <option value="2">Diesel</option>
+                    <option value="3">Gasolina</option>
+                    <option value="4">Alcool</option>
+                </select>
+                <br><br>
+                <label>Enviar Imagens do Veículo:</label>
+                <input type="file" name="foto" accept="image/*">
+                <br><br>
+                <button type="submit">Enviar Fotos</button>
+                <br><br>
+                <input type="reset" value="Limpar" class="botao">
+                <input type="submit" value="Cadastrar" onclick="alert('Anuncio realizado com sucesso!!!')" class="botao">
+            </form>
+        </section>
+    </section>
+</body>
+</html>
