@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maratona de Programação FIPP</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <h1>Faculdade de Informática de Presidente Prudente - FIPP</h1>
+
+    <h2>Formulário Cadastro de Alunos</h2>
+
+    <p><a href="https://www.devmedia.com.br/novos-tipos-de-input-da-html-5/27109" target="_blank">Novos inputs do HTML 5 para formulários</a></p>
+
+    <form name="Fcad" action="pagina.jsp" method="post">
+        <label for="inome">Nome:</label>
+        <input type="text" name="inome" size="40"  maxlength="35" placeholder="Nome Completo" required> 
+        <br><br>
+
+        <label for="iemail">E-mail:</label>
+        <input type="email" name="iemail" size="40" placeholder="exemplo@unoeste.com.br" required>
+        <br><br>
+
+        <label for="isenha">Senha:</label>
+        <input type="password" name="isenha" minlength="8" maxlength="20" placeholder="Mínimo 8 caracteres" required>
+        <br><br>
+
+        <label for="itel">Telefone:</label>
+        <input type="tel" name="tel" id="itel" pattern="^\(\d{2}\)\d{4,5}-\d{4}$" placeholder="(XX) XXXXX-XXXX" required>
+        <br><br>
+
+        <label for="iper">Período:</label>
+        <select name="iper">
+            <option value="1">Diurno</option>
+            <option value="2">Noturno</option>
+        </select>
+        <br><br>
+
+        <label for="icursos">Cursos:</label><br>
+        <input type="checkbox" name="icursos" value="1">HTML<br>
+        <input type="checkbox" name="icursos1" value="2">CSS<br>
+        <input type="checkbox" name="icursos2" value="3">JAVASCRIPT<br>
+        <input type="checkbox" name="icursos3" value="4">PYTHON<br>
+        <input type="checkbox" name="icursos4" value="5">JAVA<br>
+        <input type="checkbox" name="icursos5" value="6">PHP<br>
+        <input type="checkbox" name="icursos6" value="7">C#<br>
+        <br>
+
+        <label for="imod">Modalidade do Curso:</label><br>
+        <input type="radio" name="imod" value="1" checked="checked">Presencial
+        <input type="radio" name="imod" value="2">Ead
+        <br><br>
+
+        <label for="iduv">Dúvidas sobre o Curso:</label><br>
+        <textarea name="iduv" rows="5" cols="30"></textarea>
+        <br>
+
+        <input type="submit" value="Cadastrar" onclick="alert('Cadastro realizado com sucesso!!!')" class="botao">
+        <input type="reset" value="Limpar" class="botao">
+
+    </form>
+</body>
+</html>
