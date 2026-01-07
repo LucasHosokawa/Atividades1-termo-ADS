@@ -1,0 +1,70 @@
+@charset "UTF-8";
+
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    width: 35vw;
+    margin: auto;
+    justify-items: center;
+}
+
+.lista1 {
+    list-style-type: disc;
+    font-weight: bold;
+}
+
+.lista2 {
+    list-style-type: lower-roman;
+    font-weight: normal;
+}
+
+h2 { text-align: center;}
+
+.faculdade {
+    border: 2px solid black;
+    width: 36vw;
+    margin: 8px auto;
+    font-weight: bold;
+}
+
+img {
+    width: 50px;
+    height: 20px;
+}
+
+caption {
+    font-weight: bold;
+}
+
+table {
+    width: 36.6vw;
+    margin: 0 auto;
+}
+
+td, th { border: 2px solid black;
+         padding: 10px;
+         text-align: center;
+         font-weight: bold;
+}
+
+.cor1 {background-color: #BE60F4;}
+.cor2 {background-color: #61FFD3;}
+.cor3 {background-color: #66D5E6;}
+.cor4 {background-color: #3069F1;}
+.cor5 {background-color: #091C77;
+    color: white;}
+
+.nome li {
+    color: white;
+    background-color: #091C77;
+    display: inline;
+    padding: 12px 37px 12px 37px;
+    font-weight: bold;
+}
+
+.nome {
+    width: 93vw;
+    text-align: center;
+}
